@@ -1,5 +1,3 @@
-## Delivery pipeline
-
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=shariarhossaintanvir"><img src="https://www.gitskins.com/api/section/hero?username=shariarhossaintanvir&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F221758441%3Fu%3Df1f8c9f34208c2939056181681b02556ab1a4170%26v%3D4" alt="shariarhossaintanvir hero visual" /></a>
 </p>
@@ -56,4 +54,3 @@ COMMUNITY   = 3 followers</code></pre>
 
 <a href="https://github.com/shariarhossaintanvir">GitHub</a> · <a href="https://sites.google.com/view/shariar-hossain-tanvir/">Website</a>
 
-<p align="center"><sub>Shariar Hossain Tanvir  · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=shariarhossaintanvir">GitSkins</a></sub></p>
